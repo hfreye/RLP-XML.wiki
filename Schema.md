@@ -1,11 +1,11 @@
-Online unter: http://bsbb.eu/rlp110.xsd
-    <xml version="1.0" encoding="UTF-8" ?&gt;
-    <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+Später online unter: http://bsbb.eu/rlp110.xsd
+       <xml version="1.0" encoding="UTF-8" >
+       &lt;xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
            targetNamespace="http://bsbb.eu"
            xmlns="http://bsbb.eu."
-           elementFormDefault="qualified">
+           elementFormDefault="qualified"&gt;
   
-  ...
+        ...
   
       <xs:element name="rlp110" type="[[rlp110type]]"/>
 
