@@ -6,7 +6,7 @@
         </xs:sequence>
     </xs:complexType>
 
-Der Rahmenlehrplan besteht aus drei Teilen. Den Teilen A, B und C, die jeweils unterschiedliche Inhalte und Formen haben.
-[[atype]] 
+Der Rahmenlehrplan besteht aus drei Teilen. Den Teilen A, B und C, die jeweils unterschiedliche Inhalte und Formen haben.   
+[[atype]]  
 [[btype]]  
 [[ctype]]  
