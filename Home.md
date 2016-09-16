@@ -9,7 +9,7 @@ Der RLP soll in maschinenlesbarer Form veröffentlicht werden. Damit werden folg
 Der maschinenlesbare Plan soll als XML-Datei veröffentlicht werden, dessen Struktur in einer Schema-Datei beschrieben wird.
 
 ## Das [[RLP-Schema|Schema]] ##
-Damit die maschinenlesbare Form des RLP möglichst gut nachnutzbar ist, soll das Gesamtwerk als XML veröffentlicht werden. Um die Struktur darzustellen bieten wir ein "[[Schema]]" dafür an. Dieses [[RLP-Schema|Schema]] legt die Struktur des Plans fest. Damit ist es dann auch möglich einzelne Teile zu definieren (z.B. Fachplan Mathematik, Fachplan Polnisch, Basiscurriculum Sprachbildung, ...). <br />
+Damit die maschinenlesbare Form des RLP möglichst gut nachnutzbar ist, soll das Gesamtwerk als XML veröffentlicht werden. Um die Struktur darzustellen bieten wir ein "Schema" dafür an. Dieses [[RLP-Schema|Schema]] legt die Struktur des Plans fest. Damit ist es dann auch möglich einzelne Teile zu definieren (z.B. Fachplan Mathematik, Fachplan Polnisch, Basiscurriculum Sprachbildung, ...). <br />
 Damit wäre auch eine maschinenlesbare Auszeichnung des "normalen" Onlineplans möglich. Das ist aber z.Z. nicht geplant. Da der RLP-Online aber weiterentwickelt wird ist es aber u.U. in der Zukunft denkbar die "menschenlesbare" (http://bildungsserver.berlin-brandenburg.de/rlp-online/) und die "maschinenlesbare" (demnächst http://bsbb.eu/rlp110.xml) Form zusammenzuführen.
 
 ## Die Codierung ##
