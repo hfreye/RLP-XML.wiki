@@ -14,7 +14,7 @@
         </xs:sequence>
     </xs:complexType>
 
-   <xs:complexType name="c3type">
+    <xs:complexType name="c3type">
        <xs:sequence>
            <xs:element name="id" type="stringtype"/>
            <xs:element name="title" type="stringtype"/>
@@ -36,4 +36,4 @@
     </xs:complexType>
 
 Jedes Fach hat - neben ID und Titel - drei Abschnitte C1, C2 und C3.
-C1 ist ein [[Fließtext|textcontent]], C2 enthält die Kompetenzen und Standards, C3 befasst sich mit Themen und Inhalten. 
+C1 ist ein [[Fließtext|textcontent]], C2 [[c2type]] enthält die Kompetenzen und Standards , C3 [[c3type]] befasst sich mit Themen und Inhalten. 
