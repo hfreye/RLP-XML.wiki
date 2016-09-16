@@ -13,9 +13,9 @@ Damit die maschinenlesbare Form des RLP möglichst gut nachnutzbar ist, soll das
 Damit wäre auch eine maschinenlesbare Auszeichnung des "normalen" Onlineplans möglich. Das ist aber z.Z. nicht geplant. Da der RLP-Online aber weiterentwickelt wird ist es aber u.U. in der Zukunft denkbar die "menschenlesbare" (http://bildungsserver.berlin-brandenburg.de/rlp-online/) und die "maschinenlesbare" (demnächst http://bsbb.eu/rlp110.xml) Form zusammenzuführen.
 
 ## Die Codierung ##
-Um einzelne Teile eindeutig referenzieren zu können werden alle Teile (Kompetenzen, Standards, Inhalte, ...) mit einem Identifier (id im [[Schema|RLP-Schema]]) versehen.
+Um einzelne Teile eindeutig referenzieren zu können werden alle Teile (Kompetenzen, Standards, Inhalte, ...) mit einem Identifier (id im [[RLP-Schema|Schema]]) versehen.
 
-Der Namensraum für den Plan ist bbb-rlp110- darin wird dann 
+Der Namensraum für den Plan ist bbb-rlp110- \(???)darin wird dann 
 * im Textteil analog zur normalen Numerierung 
 * die Kompetenzen nach Kompetenzmodell
 * die Inhalte nach fachspezifischen Gesichtspunkten
