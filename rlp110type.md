@@ -1,3 +1,8 @@
+     <xs:include schemaLocation="http://bsbb.eu/fachtype.xsd"></xs:include>
+     <xs:include schemaLocation="http://bsbb.eu/atype.xsd"></xs:include>
+     <xs:include schemaLocation="http://bsbb.eu/btype.xsd"></xs:include>
+     <xs:include schemaLocation="http://bsbb.eu/ctype.xsd"></xs:include>
+
     <xs:complexType name="rlp110type">
         <xs:sequence>
             <xs:element name="a" type="atype"/>
