@@ -8,3 +8,6 @@
                        maxOccurs="4"/>
        </xs:sequence>
     </xs:complexType>
+
+Der Teil A macht in Form eines Fließtextes grundsätzliche Angaben zur Bildung und Erziehung in den Jahrgangsstufen 1-10.
+Er besteht - neben der ID und dem Titel - aus vier Kapiteln "Fließtext" [[textcontent]]. 
