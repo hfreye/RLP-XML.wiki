@@ -5,7 +5,7 @@ Der RLP soll in maschinenlesbarer Form veröffentlicht werden. Damit werden folg
 * Softwareproduzenten müssen nicht fehlerträchtig digitalisieren
 * Verweise auf Pläne lassen sich in Zukunft zumindest halbautomatisch übersetzen (zwischen einzelnen Bundesländern und bei RLP-Neuauflagen)
 
-# Format # 
+# Format #
 Der maschinenlesbare Plan soll als XML-Datei veröffentlicht werden, dessen Struktur in einer Schema-Datei beschrieben wird.
 
 ## Das [[RLP-Schema|Schema]] ##
