@@ -36,4 +36,4 @@
     </xs:complexType>
 
 Jedes Fach hat - neben ID und Titel - drei Abschnitte C1, C2 und C3.
-C1 ist ein [[Fließtext|textcontent]], C2 [[c2type]] enthält die Kompetenzen und Standards , C3 befasst sich mit Themen und Inhalten. Da die C3-Teile sich stark unterscheiden, wurde ein generischer Typ aus Fließtexten definiert. Hier sollte weiter ausdifferenziert werden, damit die Semantik besser erkennbar wird. 
+C1 ist ein [[Fließtext|textcontent]], C2 \([[c2type]]) enthält die Kompetenzen und Standards , C3 befasst sich mit Themen und Inhalten. Da die C3-Teile sich stark unterscheiden, wurde ein generischer Typ aus Fließtexten definiert. Hier sollte weiter ausdifferenziert werden, damit die Semantik besser erkennbar wird. 
