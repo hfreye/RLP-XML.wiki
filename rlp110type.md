@@ -1,4 +1,4 @@
-  <xs:complexType name="rlp110type">
+    <xs:complexType name="rlp110type">
         <xs:sequence>
             <xs:element name="a" type="[[atype]]"/>
             <xs:element name="b" type="[[btype]]"/>
